@@ -1,1 +1,1 @@
-# AI-CAREER-PULSE-DECODING-JOB-MARKET-
+This project bridges the gap between complex job market data and aspiring tech professionals by translating market dynamics into actionable visual insights. Through dynamic Tableau visualizations, AI Career Pulse demystifies key career drivers—such as high-demand skills, compensation trends, and experience benchmarks—enabling newcomers to make informed, data-backed decisions about their AI career trajectories. 
